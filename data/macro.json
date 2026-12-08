@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:48:25+00:00",
+ "actualizado": "2026-12-08T02:26:34+00:00",
  "fuentes": {
   "ipc": "INE (IPC base 2016=100), republicado por BCB · https://www.bcb.gob.bo/?q=indicadores_inflacion",
   "tipo_cambio": "BCB · Tabla de cotizaciones · https://www.bcb.gob.bo/?q=cotizaciones_tc",
@@ -440,7 +440,7 @@
   }
  ],
  "tipo_cambio": {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "tabla": "229-26",
   "oficial_bs_usd": 12.09,
   "monedas": {
@@ -579,8 +579,8 @@
   }
  },
  "ufv": {
-  "fecha": "2026-12-06",
-  "valor": 3.38803
+  "fecha": "2026-12-08",
+  "valor": 3.38927
  },
  "tc_historico": [
   {
@@ -905,6 +905,10 @@
   },
   {
    "fecha": "2026-12-06",
+   "oficial": 12.09
+  },
+  {
+   "fecha": "2026-12-07",
    "oficial": 12.09
   }
  ],
