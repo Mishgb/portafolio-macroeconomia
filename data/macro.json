@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T03:27:20+00:00",
+ "actualizado": "2026-12-11T06:02:01+00:00",
  "fuentes": {
   "ipc": "INE (IPC base 2016=100), republicado por BCB · https://www.bcb.gob.bo/?q=indicadores_inflacion",
   "tipo_cambio": "BCB · Tabla de cotizaciones · https://www.bcb.gob.bo/?q=cotizaciones_tc",
@@ -440,147 +440,147 @@
   }
  ],
  "tipo_cambio": {
-  "fecha": "2026-12-09",
-  "tabla": "231-26",
-  "oficial_bs_usd": 12.08,
+  "fecha": "2026-12-11",
+  "tabla": "233-26",
+  "oficial_bs_usd": 12.0,
   "monedas": {
    "ARS": {
     "pais": "ARGENTINA",
     "moneda": "PESO",
-    "bs_por_unidad": 0.00745,
-    "unidades_por_usd": 1620.8762
+    "bs_por_unidad": 0.00737,
+    "unidades_por_usd": 1627.2771
    },
    "AUD": {
     "pais": "AUSTRALIA",
     "moneda": "DÓLAR",
-    "bs_por_unidad": 7.94502,
-    "unidades_por_usd": 1.52045
+    "bs_por_unidad": 7.8084,
+    "unidades_por_usd": 1.53681
    },
    "BRL": {
     "pais": "BRASIL",
     "moneda": "REAL",
-    "bs_por_unidad": 2.10986,
-    "unidades_por_usd": 5.7255
+    "bs_por_unidad": 2.07969,
+    "unidades_por_usd": 5.7701
    },
    "CAD": {
     "pais": "CANADÁ",
     "moneda": "DÓLAR",
-    "bs_por_unidad": 8.47779,
-    "unidades_por_usd": 1.4249
+    "bs_por_unidad": 8.33333,
+    "unidades_por_usd": 1.44
    },
    "CLP": {
     "pais": "CHILE",
     "moneda": "PESO",
-    "bs_por_unidad": 0.01175,
-    "unidades_por_usd": 1028.08
+    "bs_por_unidad": 0.01154,
+    "unidades_por_usd": 1040.25
    },
    "COP": {
     "pais": "COLOMBIA",
     "moneda": "PESO",
-    "bs_por_unidad": 0.00345,
-    "unidades_por_usd": 3499.05
+    "bs_por_unidad": 0.0034,
+    "unidades_por_usd": 3532.07
    },
    "KRW": {
     "pais": "COREA DEL SUR",
     "moneda": "WON",
-    "bs_por_unidad": 0.00916,
-    "unidades_por_usd": 1319.37
+    "bs_por_unidad": 0.00901,
+    "unidades_por_usd": 1331.56
    },
    "AED": {
     "pais": "EMIRATOS ÁRABES",
     "moneda": "DIRHAM",
-    "bs_por_unidad": 3.28886,
+    "bs_por_unidad": 3.26708,
     "unidades_por_usd": 3.673
    },
    "HKD": {
     "pais": "HONG KONG",
     "moneda": "DÓLAR",
-    "bs_por_unidad": 1.54241,
-    "unidades_por_usd": 7.8319
+    "bs_por_unidad": 1.53192,
+    "unidades_por_usd": 7.8333
    },
    "INR": {
     "pais": "INDIA",
     "moneda": "RUPIA",
-    "bs_por_unidad": 0.13054,
-    "unidades_por_usd": 92.5388
+    "bs_por_unidad": 0.12936,
+    "unidades_por_usd": 92.7675
    },
    "JPY": {
     "pais": "JAPÓN",
     "moneda": "YEN",
-    "bs_por_unidad": 0.07515,
-    "unidades_por_usd": 160.75
+    "bs_por_unidad": 0.0742,
+    "unidades_por_usd": 161.72
    },
    "MXN": {
     "pais": "MÉXICO",
     "moneda": "PESO",
-    "bs_por_unidad": 0.60624,
-    "unidades_por_usd": 19.9262
+    "bs_por_unidad": 0.59987,
+    "unidades_por_usd": 20.0045
    },
    "NOK": {
     "pais": "NORUEGA",
     "moneda": "CORONA",
-    "bs_por_unidad": 1.22438,
-    "unidades_por_usd": 9.8662
+    "bs_por_unidad": 1.20745,
+    "unidades_por_usd": 9.9383
    },
    "PYG": {
     "pais": "PARAGUAY",
     "moneda": "GUARANI",
     "bs_por_unidad": 0.00191,
-    "unidades_por_usd": 6336.2
+    "unidades_por_usd": 6.271
    },
    "PEN": {
     "pais": "PERÚ",
     "moneda": "NUEVO SOL",
-    "bs_por_unidad": 3.48117,
-    "unidades_por_usd": 3.4701
+    "bs_por_unidad": 3.45314,
+    "unidades_por_usd": 3.4751
    },
    "GBP": {
     "pais": "REINO UNIDO",
     "moneda": "LIBRA",
-    "bs_por_unidad": 15.71975,
-    "unidades_por_usd": 0.76846
+    "bs_por_unidad": 15.4932,
+    "unidades_por_usd": 0.77453
    },
    "CNY": {
     "pais": "REP. POPULAR CHINA",
     "moneda": "YUAN RENMINBI",
-    "bs_por_unidad": 1.80968,
-    "unidades_por_usd": 6.6752
+    "bs_por_unidad": 1.79681,
+    "unidades_por_usd": 6.6785
    },
    "CNH": {
     "pais": "REP. POPULAR CHINA OFFSHORE",
     "moneda": "YUAN RENMINBI OFFSHORE",
-    "bs_por_unidad": 1.80955,
-    "unidades_por_usd": 6.6757
+    "bs_por_unidad": 1.79539,
+    "unidades_por_usd": 6.6838
    },
    "SEK": {
     "pais": "SUECIA",
     "moneda": "CORONA",
-    "bs_por_unidad": 1.1671,
-    "unidades_por_usd": 10.3504
+    "bs_por_unidad": 1.14412,
+    "unidades_por_usd": 10.4884
    },
    "CHF": {
     "pais": "SUIZA",
     "moneda": "FRANCO",
-    "bs_por_unidad": 14.11875,
-    "unidades_por_usd": 0.8556
+    "bs_por_unidad": 13.86322,
+    "unidades_por_usd": 0.8656
    },
    "EUR": {
     "pais": "UNIÓN EUROPEA",
     "moneda": "EURO",
-    "bs_por_unidad": 13.12487,
-    "unidades_por_usd": 0.92039
+    "bs_por_unidad": 12.9132,
+    "unidades_por_usd": 0.92928
    },
    "UYU": {
     "pais": "URUGUAY",
     "moneda": "PESO",
-    "bs_por_unidad": 0.29207,
-    "unidades_por_usd": 41.36
+    "bs_por_unidad": 0.28989,
+    "unidades_por_usd": 41.3955
    }
   }
  },
  "ufv": {
-  "fecha": "2026-12-10",
-  "valor": 3.39051
+  "fecha": "2026-12-11",
+  "valor": 3.3912
  },
  "tc_historico": [
   {
@@ -918,6 +918,10 @@
   {
    "fecha": "2026-12-09",
    "oficial": 12.08
+  },
+  {
+   "fecha": "2026-12-11",
+   "oficial": 12.0
   }
  ],
  "errores": []
