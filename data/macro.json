@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T17:47:29+00:00",
+ "actualizado": "2026-12-19T17:13:52+00:00",
  "fuentes": {
   "ipc": "INE (IPC base 2016=100), republicado por BCB · https://www.bcb.gob.bo/?q=indicadores_inflacion",
   "tipo_cambio": "BCB · Tabla de cotizaciones · https://www.bcb.gob.bo/?q=cotizaciones_tc",
@@ -952,5 +952,9 @@
    "oficial": 11.75
   }
  ],
- "errores": []
+ "errores": [
+  "ipc: HTTP Error 403: Forbidden",
+  "tipo_cambio: HTTP Error 403: Forbidden",
+  "ufv: HTTP Error 403: Forbidden"
+ ]
 }
