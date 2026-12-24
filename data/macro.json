@@ -1,335 +1,11 @@
 {
- "actualizado": "2026-12-23T19:13:12+00:00",
+ "actualizado": "2026-12-24T19:05:00+00:00",
  "fuentes": {
   "ipc": "INE (IPC base 2016=100), republicado por BCB · https://www.bcb.gob.bo/?q=indicadores_inflacion",
   "tipo_cambio": "BCB · Tabla de cotizaciones · https://www.bcb.gob.bo/?q=cotizaciones_tc",
   "ufv": "BCB · Unidad de Fomento de Vivienda · https://www.bcb.gob.bo/?q=servicios/ufv/datos_estadisticos"
  },
  "ipc": [
-  {
-   "periodo": "2022-10",
-   "mes": "Octubre",
-   "anio": 2022,
-   "indice": 108.18,
-   "mensual": 0.75,
-   "acumulada": 2.52,
-   "interanual": 2.89
-  },
-  {
-   "periodo": "2022-11",
-   "mes": "Noviembre",
-   "anio": 2022,
-   "indice": 108.69,
-   "mensual": 0.47,
-   "acumulada": 3.0,
-   "interanual": 3.17
-  },
-  {
-   "periodo": "2022-12",
-   "mes": "Diciembre",
-   "anio": 2022,
-   "indice": 108.82,
-   "mensual": 0.12,
-   "acumulada": 3.12,
-   "interanual": 3.12
-  },
-  {
-   "periodo": "2023-01",
-   "mes": "Enero",
-   "anio": 2023,
-   "indice": 109.18,
-   "mensual": 0.33,
-   "acumulada": 0.33,
-   "interanual": 3.14
-  },
-  {
-   "periodo": "2023-02",
-   "mes": "Febrero",
-   "anio": 2023,
-   "indice": 108.7,
-   "mensual": -0.44,
-   "acumulada": -0.11,
-   "interanual": 2.57
-  },
-  {
-   "periodo": "2023-03",
-   "mes": "Marzo",
-   "anio": 2023,
-   "indice": 108.61,
-   "mensual": -0.08,
-   "acumulada": -0.19,
-   "interanual": 2.53
-  },
-  {
-   "periodo": "2023-04",
-   "mes": "Abril",
-   "anio": 2023,
-   "indice": 108.81,
-   "mensual": 0.18,
-   "acumulada": -0.003,
-   "interanual": 2.7
-  },
-  {
-   "periodo": "2023-05",
-   "mes": "Mayo",
-   "anio": 2023,
-   "indice": 109.44,
-   "mensual": 0.57,
-   "acumulada": 0.57,
-   "interanual": 2.9
-  },
-  {
-   "periodo": "2023-06",
-   "mes": "Junio",
-   "anio": 2023,
-   "indice": 109.68,
-   "mensual": 0.22,
-   "acumulada": 0.79,
-   "interanual": 2.73
-  },
-  {
-   "periodo": "2023-07",
-   "mes": "Julio",
-   "anio": 2023,
-   "indice": 110.08,
-   "mensual": 0.37,
-   "acumulada": 1.16,
-   "interanual": 2.7
-  },
-  {
-   "periodo": "2023-08",
-   "mes": "Agosto",
-   "anio": 2023,
-   "indice": 110.51,
-   "mensual": 0.39,
-   "acumulada": 1.55,
-   "interanual": 3.06
-  },
-  {
-   "periodo": "2023-09",
-   "mes": "Septiembre",
-   "anio": 2023,
-   "indice": 110.44,
-   "mensual": -0.06,
-   "acumulada": 1.49,
-   "interanual": 2.85
-  },
-  {
-   "periodo": "2023-10",
-   "mes": "Octubre",
-   "anio": 2023,
-   "indice": 110.43,
-   "mensual": -0.01,
-   "acumulada": 1.48,
-   "interanual": 2.08
-  },
-  {
-   "periodo": "2023-12",
-   "mes": "Diciembre",
-   "anio": 2023,
-   "indice": 111.12,
-   "mensual": 0.63,
-   "acumulada": 2.12,
-   "interanual": 2.12
-  },
-  {
-   "periodo": "2024-01",
-   "mes": "Enero",
-   "anio": 2024,
-   "indice": 111.21,
-   "mensual": 0.08,
-   "acumulada": 0.08,
-   "interanual": 1.86
-  },
-  {
-   "periodo": "2024-02",
-   "mes": "Febrero",
-   "anio": 2024,
-   "indice": 111.43,
-   "mensual": 0.2,
-   "acumulada": 0.28,
-   "interanual": 2.52
-  },
-  {
-   "periodo": "2024-03",
-   "mes": "Marzo",
-   "anio": 2024,
-   "indice": 111.94,
-   "mensual": 0.46,
-   "acumulada": 0.74,
-   "interanual": 3.06
-  },
-  {
-   "periodo": "2024-04",
-   "mes": "Abril",
-   "anio": 2024,
-   "indice": 112.58,
-   "mensual": 0.57,
-   "acumulada": 1.31,
-   "interanual": 3.46
-  },
-  {
-   "periodo": "2024-05",
-   "mes": "Mayo",
-   "anio": 2024,
-   "indice": 113.29,
-   "mensual": 0.63,
-   "acumulada": 1.95,
-   "interanual": 3.52
-  },
-  {
-   "periodo": "2024-06",
-   "mes": "Junio",
-   "anio": 2024,
-   "indice": 113.9,
-   "mensual": 0.54,
-   "acumulada": 2.49,
-   "interanual": 3.84
-  },
-  {
-   "periodo": "2024-07",
-   "mes": "Julio",
-   "anio": 2024,
-   "indice": 114.43,
-   "mensual": 0.47,
-   "acumulada": 2.98,
-   "interanual": 3.95
-  },
-  {
-   "periodo": "2024-08",
-   "mes": "Agosto",
-   "anio": 2024,
-   "indice": 116.25,
-   "mensual": 1.58,
-   "acumulada": 4.61,
-   "interanual": 5.19
-  },
-  {
-   "periodo": "2024-09",
-   "mes": "Septiembre",
-   "anio": 2024,
-   "indice": 117.27,
-   "mensual": 0.88,
-   "acumulada": 5.53,
-   "interanual": 6.18
-  },
-  {
-   "periodo": "2024-10",
-   "mes": "Octubre",
-   "anio": 2024,
-   "indice": 119.2,
-   "mensual": 1.64,
-   "acumulada": 7.26,
-   "interanual": 7.94
-  },
-  {
-   "periodo": "2024-11",
-   "mes": "Noviembre",
-   "anio": 2024,
-   "indice": 120.92,
-   "mensual": 1.45,
-   "acumulada": 8.82,
-   "interanual": 9.51
-  },
-  {
-   "periodo": "2024-12",
-   "mes": "Diciembre",
-   "anio": 2024,
-   "indice": 122.21,
-   "mensual": 1.06,
-   "acumulada": 9.97,
-   "interanual": 9.97
-  },
-  {
-   "periodo": "2025-01",
-   "mes": "Enero",
-   "anio": 2025,
-   "indice": 124.19,
-   "mensual": 1.95,
-   "acumulada": 1.95,
-   "interanual": 12.03
-  },
-  {
-   "periodo": "2025-02",
-   "mes": "Febrero",
-   "anio": 2025,
-   "indice": 126.17,
-   "mensual": 1.26,
-   "acumulada": 3.24,
-   "interanual": 13.22
-  },
-  {
-   "periodo": "2025-03",
-   "mes": "Marzo",
-   "anio": 2025,
-   "indice": 128.32,
-   "mensual": 1.71,
-   "acumulada": 5.0,
-   "interanual": 14.63
-  },
-  {
-   "periodo": "2025-04",
-   "mes": "Abril",
-   "anio": 2025,
-   "indice": 129.47,
-   "mensual": 0.9,
-   "acumulada": 5.95,
-   "interanual": 15.01
-  },
-  {
-   "periodo": "2025-05",
-   "mes": "Mayo",
-   "anio": 2025,
-   "indice": 134.2,
-   "mensual": 3.65,
-   "acumulada": 9.81,
-   "interanual": 18.46
-  },
-  {
-   "periodo": "2025-06",
-   "mes": "Junio",
-   "anio": 2025,
-   "indice": 141.19,
-   "mensual": 5.21,
-   "acumulada": 15.53,
-   "interanual": 23.96
-  },
-  {
-   "periodo": "2025-07",
-   "mes": "Julio",
-   "anio": 2025,
-   "indice": 142.88,
-   "mensual": 1.2,
-   "acumulada": 16.92,
-   "interanual": 24.86
-  },
-  {
-   "periodo": "2025-08",
-   "mes": "Agosto",
-   "anio": 2025,
-   "indice": 144.32,
-   "mensual": 1.01,
-   "acumulada": 18.09,
-   "interanual": 24.15
-  },
-  {
-   "periodo": "2025-09",
-   "mes": "Septiembre",
-   "anio": 2025,
-   "indice": 144.61,
-   "mensual": 0.2,
-   "acumulada": 18.33,
-   "interanual": 23.32
-  },
-  {
-   "periodo": "2025-10",
-   "mes": "Octubre",
-   "anio": 2025,
-   "indice": 145.7,
-   "mensual": 0.75,
-   "acumulada": 19.22,
-   "interanual": 22.23
-  },
   {
    "periodo": "2025-11",
    "mes": "Noviembre",
@@ -440,147 +116,147 @@
   }
  ],
  "tipo_cambio": {
-  "fecha": "2026-12-23",
-  "tabla": "241-26",
-  "oficial_bs_usd": 11.67,
+  "fecha": "2026-12-24",
+  "tabla": "242-26",
+  "oficial_bs_usd": 11.68,
   "monedas": {
    "ARS": {
     "pais": "ARGENTINA",
     "moneda": "PESO",
     "bs_por_unidad": 0.00717,
-    "unidades_por_usd": 1627.647
+    "unidades_por_usd": 1629.6224
    },
    "AUD": {
     "pais": "AUSTRALIA",
     "moneda": "DÓLAR",
-    "bs_por_unidad": 7.58783,
-    "unidades_por_usd": 1.53799
+    "bs_por_unidad": 7.59319,
+    "unidades_por_usd": 1.53822
    },
    "BRL": {
     "pais": "BRASIL",
     "moneda": "REAL",
-    "bs_por_unidad": 2.06388,
-    "unidades_por_usd": 5.6544
+    "bs_por_unidad": 2.06817,
+    "unidades_por_usd": 5.6475
    },
    "CAD": {
     "pais": "CANADÁ",
     "moneda": "DÓLAR",
-    "bs_por_unidad": 8.1324,
-    "unidades_por_usd": 1.435
+    "bs_por_unidad": 8.12861,
+    "unidades_por_usd": 1.4369
    },
    "CLP": {
     "pais": "CHILE",
     "moneda": "PESO",
-    "bs_por_unidad": 0.01148,
-    "unidades_por_usd": 1016.66
+    "bs_por_unidad": 0.01153,
+    "unidades_por_usd": 1013.33
    },
    "COP": {
     "pais": "COLOMBIA",
     "moneda": "PESO",
-    "bs_por_unidad": 0.00336,
-    "unidades_por_usd": 3475.45
+    "bs_por_unidad": 0.00341,
+    "unidades_por_usd": 3422.25
    },
    "KRW": {
     "pais": "COREA DEL SUR",
     "moneda": "WON",
     "bs_por_unidad": 0.00872,
-    "unidades_por_usd": 1337.78
+    "unidades_por_usd": 1339.31
    },
    "AED": {
     "pais": "EMIRATOS ÁRABES",
     "moneda": "DIRHAM",
-    "bs_por_unidad": 3.1775,
-    "unidades_por_usd": 3.6727
+    "bs_por_unidad": 3.17996,
+    "unidades_por_usd": 3.673
    },
    "HKD": {
     "pais": "HONG KONG",
     "moneda": "DÓLAR",
-    "bs_por_unidad": 1.48966,
-    "unidades_por_usd": 7.834
+    "bs_por_unidad": 1.49071,
+    "unidades_por_usd": 7.8352
    },
    "INR": {
     "pais": "INDIA",
     "moneda": "RUPIA",
-    "bs_por_unidad": 0.12577,
-    "unidades_por_usd": 92.785
+    "bs_por_unidad": 0.1258,
+    "unidades_por_usd": 92.8488
    },
    "JPY": {
     "pais": "JAPÓN",
     "moneda": "YEN",
-    "bs_por_unidad": 0.07218,
-    "unidades_por_usd": 161.69
+    "bs_por_unidad": 0.07217,
+    "unidades_por_usd": 161.85
    },
    "MXN": {
     "pais": "MÉXICO",
     "moneda": "PESO",
-    "bs_por_unidad": 0.58494,
-    "unidades_por_usd": 19.9509
+    "bs_por_unidad": 0.58763,
+    "unidades_por_usd": 19.8765
    },
    "NOK": {
     "pais": "NORUEGA",
     "moneda": "CORONA",
-    "bs_por_unidad": 1.1754,
-    "unidades_por_usd": 9.9285
+    "bs_por_unidad": 1.17335,
+    "unidades_por_usd": 9.9544
    },
    "PYG": {
     "pais": "PARAGUAY",
     "moneda": "GUARANI",
     "bs_por_unidad": 0.00188,
-    "unidades_por_usd": 6.2
+    "unidades_por_usd": 6204.7
    },
    "PEN": {
     "pais": "PERÚ",
     "moneda": "NUEVO SOL",
-    "bs_por_unidad": 3.34192,
-    "unidades_por_usd": 3.492
+    "bs_por_unidad": 3.34421,
+    "unidades_por_usd": 3.4926
    },
    "GBP": {
     "pais": "REINO UNIDO",
     "moneda": "LIBRA",
-    "bs_por_unidad": 14.92938,
-    "unidades_por_usd": 0.78168
+    "bs_por_unidad": 14.88846,
+    "unidades_por_usd": 0.7845
    },
    "CNY": {
     "pais": "REP. POPULAR CHINA",
     "moneda": "YUAN RENMINBI",
-    "bs_por_unidad": 1.73992,
-    "unidades_por_usd": 6.7072
+    "bs_por_unidad": 1.74201,
+    "unidades_por_usd": 6.7049
    },
    "CNH": {
     "pais": "REP. POPULAR CHINA OFFSHORE",
     "moneda": "YUAN RENMINBI OFFSHORE",
-    "bs_por_unidad": 1.73899,
-    "unidades_por_usd": 6.7108
+    "bs_por_unidad": 1.74045,
+    "unidades_por_usd": 6.7109
    },
    "SEK": {
     "pais": "SUECIA",
     "moneda": "CORONA",
-    "bs_por_unidad": 1.11015,
-    "unidades_por_usd": 10.5121
+    "bs_por_unidad": 1.1109,
+    "unidades_por_usd": 10.514
    },
    "CHF": {
     "pais": "SUIZA",
     "moneda": "FRANCO",
-    "bs_por_unidad": 13.48977,
-    "unidades_por_usd": 0.8651
+    "bs_por_unidad": 13.49041,
+    "unidades_por_usd": 0.8658
    },
    "EUR": {
     "pais": "UNIÓN EUROPEA",
     "moneda": "EURO",
-    "bs_por_unidad": 12.49037,
-    "unidades_por_usd": 0.93432
+    "bs_por_unidad": 12.46611,
+    "unidades_por_usd": 0.93694
    },
    "UYU": {
     "pais": "URUGUAY",
     "moneda": "PESO",
-    "bs_por_unidad": 0.28165,
-    "unidades_por_usd": 41.4346
+    "bs_por_unidad": 0.28249,
+    "unidades_por_usd": 41.3468
    }
   }
  },
  "ufv": {
-  "fecha": "2026-12-23",
-  "valor": 3.39948
+  "fecha": "2026-12-24",
+  "valor": 3.40017
  },
  "tc_historico": [
   {
@@ -966,6 +642,10 @@
   {
    "fecha": "2026-12-23",
    "oficial": 11.67
+  },
+  {
+   "fecha": "2026-12-24",
+   "oficial": 11.68
   }
  ],
  "errores": []
